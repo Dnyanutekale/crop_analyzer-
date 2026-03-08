@@ -1,0 +1,214 @@
+{
+    "Wheat": {
+        "soil_types": [
+            "Clay",
+            "Black",
+            "Red"
+        ],
+        "seasons": [
+            "Rabi"
+        ],
+        "min_temp": 10,
+        "max_temp": 25,
+        "min_rain": 400,
+        "max_rain": 1000,
+        "water_need": "Medium",
+        "expected_yield": "High",
+        "rotation": [
+            "Legumes",
+            "Soybean",
+            "Mustard"
+        ]
+    },
+    "Rice": {
+        "soil_types": [
+            "Clay",
+            "Black"
+        ],
+        "seasons": [
+            "Kharif",
+            "Summer"
+        ],
+        "min_temp": 20,
+        "max_temp": 35,
+        "min_rain": 1000,
+        "max_rain": 3000,
+        "water_need": "High",
+        "expected_yield": "High",
+        "rotation": [
+            "Legumes",
+            "Wheat",
+            "Potato"
+        ]
+    },
+    "Cotton": {
+        "soil_types": [
+            "Black",
+            "Clay"
+        ],
+        "seasons": [
+            "Kharif"
+        ],
+        "min_temp": 21,
+        "max_temp": 30,
+        "min_rain": 500,
+        "max_rain": 1000,
+        "water_need": "Medium",
+        "expected_yield": "Medium",
+        "rotation": [
+            "Sorghum",
+            "Groundnut",
+            "Gram"
+        ]
+    },
+    "Maize": {
+        "soil_types": [
+            "Red",
+            "Black",
+            "Clay"
+        ],
+        "seasons": [
+            "Kharif",
+            "Rabi",
+            "Summer"
+        ],
+        "min_temp": 18,
+        "max_temp": 27,
+        "min_rain": 500,
+        "max_rain": 800,
+        "water_need": "Medium",
+        "expected_yield": "High",
+        "rotation": [
+            "Soybean",
+            "Cowpea",
+            "Mustard"
+        ]
+    },
+    "Sugarcane": {
+        "soil_types": [
+            "Clay",
+            "Black",
+            "Red"
+        ],
+        "seasons": [
+            "Kharif",
+            "Rabi"
+        ],
+        "min_temp": 20,
+        "max_temp": 35,
+        "min_rain": 1500,
+        "max_rain": 2500,
+        "water_need": "High",
+        "expected_yield": "Very High",
+        "rotation": [
+            "Legumes",
+            "Onion",
+            "Garlic"
+        ]
+    },
+    "Millet": {
+        "soil_types": [
+            "Sandy",
+            "Red"
+        ],
+        "seasons": [
+            "Kharif",
+            "Summer"
+        ],
+        "min_temp": 25,
+        "max_temp": 35,
+        "min_rain": 300,
+        "max_rain": 600,
+        "water_need": "Low",
+        "expected_yield": "Medium",
+        "rotation": [
+            "Pulses",
+            "Groundnut"
+        ]
+    },
+    "Groundnut": {
+        "soil_types": [
+            "Sandy",
+            "Red",
+            "Black"
+        ],
+        "seasons": [
+            "Kharif",
+            "Rabi",
+            "Summer"
+        ],
+        "min_temp": 20,
+        "max_temp": 30,
+        "min_rain": 500,
+        "max_rain": 1000,
+        "water_need": "Medium",
+        "expected_yield": "Medium",
+        "rotation": [
+            "Cotton",
+            "Millet",
+            "Sorghum"
+        ]
+    },
+    "Soybean": {
+        "soil_types": [
+            "Black",
+            "Clay"
+        ],
+        "seasons": [
+            "Kharif"
+        ],
+        "min_temp": 20,
+        "max_temp": 30,
+        "min_rain": 600,
+        "max_rain": 1000,
+        "water_need": "Medium",
+        "expected_yield": "Medium",
+        "rotation": [
+            "Wheat",
+            "Gram",
+            "Potato"
+        ]
+    },
+    "Potato": {
+        "soil_types": [
+            "Sandy",
+            "Red",
+            "Black"
+        ],
+        "seasons": [
+            "Rabi"
+        ],
+        "min_temp": 15,
+        "max_temp": 25,
+        "min_rain": 500,
+        "max_rain": 800,
+        "water_need": "Medium",
+        "expected_yield": "High",
+        "rotation": [
+            "Maize",
+            "Rice",
+            "Cabbage"
+        ]
+    },
+    "Mustard": {
+        "soil_types": [
+            "Sandy",
+            "Red",
+            "Black"
+        ],
+        "seasons": [
+            "Rabi"
+        ],
+        "min_temp": 10,
+        "max_temp": 25,
+        "min_rain": 300,
+        "max_rain": 600,
+        "water_need": "Low",
+        "expected_yield": "Medium",
+        "rotation": [
+            "Wheat",
+            "Gram",
+            "Maize"
+        ]
+    }
+}

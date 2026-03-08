@@ -1,0 +1,599 @@
+[
+    {
+        "timestamp": "2026-03-07 15:17:17",
+        "location": "Nashik",
+        "soil": "Black",
+        "season": "Kharif",
+        "rain": 800.0,
+        "temp": 27.0,
+        "water_avail": "High",
+        "crops": [
+            {
+                "crop": "Rice",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Wheat",
+                    "Potato"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Cotton",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Sorghum",
+                    "Groundnut",
+                    "Gram"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Maize",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Soybean",
+                    "Cowpea",
+                    "Mustard"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Sugarcane",
+                "score": 100,
+                "expected_yield": "Very High",
+                "rotation": [
+                    "Legumes",
+                    "Onion",
+                    "Garlic"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Groundnut",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Cotton",
+                    "Millet",
+                    "Sorghum"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Soybean",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Potato"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Millet",
+                "score": 57,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Pulses",
+                    "Groundnut"
+                ],
+                "reason": "Prefers Sandy, Red • Too much rain (max 600mm)"
+            },
+            {
+                "crop": "Wheat",
+                "score": 52,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Soybean",
+                    "Mustard"
+                ],
+                "reason": "Grows in Rabi • Too hot (max 25°C)"
+            },
+            {
+                "crop": "Potato",
+                "score": 52,
+                "expected_yield": "High",
+                "rotation": [
+                    "Maize",
+                    "Rice",
+                    "Cabbage"
+                ],
+                "reason": "Grows in Rabi • Too hot (max 25°C)"
+            }
+        ],
+        "risk": {
+            "risk_level": "Low",
+            "risk_score": 0,
+            "warnings": [
+                "Optimal weather window."
+            ],
+            "irrigation": "Standard irrigation schedule tailored to specific crop requirements."
+        }
+    },
+    {
+        "timestamp": "2026-03-07 14:51:48",
+        "location": "pune",
+        "soil": "Black",
+        "season": "Summer",
+        "rain": 800.0,
+        "temp": 25.0,
+        "water_avail": "Medium",
+        "crops": [
+            {
+                "crop": "Maize",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Soybean",
+                    "Cowpea",
+                    "Mustard"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Groundnut",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Cotton",
+                    "Millet",
+                    "Sorghum"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Rice",
+                "score": 90,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Wheat",
+                    "Potato"
+                ],
+                "reason": "Needs more water (min 1000mm)"
+            },
+            {
+                "crop": "Wheat",
+                "score": 60,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Soybean",
+                    "Mustard"
+                ],
+                "reason": "Grows in Rabi"
+            },
+            {
+                "crop": "Cotton",
+                "score": 60,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Sorghum",
+                    "Groundnut",
+                    "Gram"
+                ],
+                "reason": "Grows in Kharif"
+            },
+            {
+                "crop": "Soybean",
+                "score": 60,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Potato"
+                ],
+                "reason": "Grows in Kharif"
+            },
+            {
+                "crop": "Potato",
+                "score": 60,
+                "expected_yield": "High",
+                "rotation": [
+                    "Maize",
+                    "Rice",
+                    "Cabbage"
+                ],
+                "reason": "Grows in Rabi"
+            },
+            {
+                "crop": "Millet",
+                "score": 57,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Pulses",
+                    "Groundnut"
+                ],
+                "reason": "Prefers Sandy, Red • Too much rain (max 600mm)"
+            },
+            {
+                "crop": "Mustard",
+                "score": 47,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Maize"
+                ],
+                "reason": "Grows in Rabi • Too much rain (max 600mm)"
+            }
+        ],
+        "risk": {
+            "risk_level": "Low",
+            "risk_score": 0,
+            "warnings": [
+                "Optimal weather window."
+            ],
+            "irrigation": "Standard irrigation schedule tailored to specific crop requirements."
+        }
+    },
+    {
+        "timestamp": "2026-03-07 14:50:48",
+        "location": "pune",
+        "soil": "Black",
+        "season": "Rabi",
+        "rain": 800.0,
+        "temp": 25.0,
+        "water_avail": "Medium",
+        "crops": [
+            {
+                "crop": "Wheat",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Soybean",
+                    "Mustard"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Maize",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Soybean",
+                    "Cowpea",
+                    "Mustard"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Groundnut",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Cotton",
+                    "Millet",
+                    "Sorghum"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Potato",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Maize",
+                    "Rice",
+                    "Cabbage"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Mustard",
+                "score": 87,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Maize"
+                ],
+                "reason": "Too much rain (max 600mm)"
+            },
+            {
+                "crop": "Sugarcane",
+                "score": 77,
+                "expected_yield": "Very High",
+                "rotation": [
+                    "Legumes",
+                    "Onion",
+                    "Garlic"
+                ],
+                "reason": "Needs more water (min 1500mm)"
+            },
+            {
+                "crop": "Cotton",
+                "score": 60,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Sorghum",
+                    "Groundnut",
+                    "Gram"
+                ],
+                "reason": "Grows in Kharif"
+            },
+            {
+                "crop": "Soybean",
+                "score": 60,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Potato"
+                ],
+                "reason": "Grows in Kharif"
+            },
+            {
+                "crop": "Rice",
+                "score": 50,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Wheat",
+                    "Potato"
+                ],
+                "reason": "Grows in Kharif, Summer • Needs more water (min 1000mm)"
+            }
+        ],
+        "risk": {
+            "risk_level": "Low",
+            "risk_score": 0,
+            "warnings": [
+                "Optimal weather window."
+            ],
+            "irrigation": "Standard irrigation schedule tailored to specific crop requirements."
+        }
+    },
+    {
+        "timestamp": "2026-03-07 11:52:06",
+        "location": "Nashik",
+        "soil": "Black",
+        "season": "Kharif",
+        "rain": 800.0,
+        "temp": 27.0,
+        "water_avail": "High",
+        "crops": [
+            {
+                "crop": "Rice",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Wheat",
+                    "Potato"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Cotton",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Sorghum",
+                    "Groundnut",
+                    "Gram"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Maize",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Soybean",
+                    "Cowpea",
+                    "Mustard"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Sugarcane",
+                "score": 100,
+                "expected_yield": "Very High",
+                "rotation": [
+                    "Legumes",
+                    "Onion",
+                    "Garlic"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Groundnut",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Cotton",
+                    "Millet",
+                    "Sorghum"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Soybean",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Potato"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Millet",
+                "score": 57,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Pulses",
+                    "Groundnut"
+                ],
+                "reason": "Prefers Sandy, Red • Too much rain (max 600mm)"
+            },
+            {
+                "crop": "Wheat",
+                "score": 52,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Soybean",
+                    "Mustard"
+                ],
+                "reason": "Grows in Rabi • Too hot (max 25°C)"
+            },
+            {
+                "crop": "Potato",
+                "score": 52,
+                "expected_yield": "High",
+                "rotation": [
+                    "Maize",
+                    "Rice",
+                    "Cabbage"
+                ],
+                "reason": "Grows in Rabi • Too hot (max 25°C)"
+            }
+        ],
+        "risk": {
+            "risk_level": "Low",
+            "risk_score": 0,
+            "warnings": [
+                "Optimal weather window."
+            ],
+            "irrigation": "Standard irrigation schedule tailored to specific crop requirements."
+        }
+    },
+    {
+        "timestamp": "2026-03-07 11:51:39",
+        "location": "Nashik",
+        "soil": "Black",
+        "season": "Kharif",
+        "rain": 800.0,
+        "temp": 25.0,
+        "water_avail": "High",
+        "crops": [
+            {
+                "crop": "Rice",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Wheat",
+                    "Potato"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Cotton",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Sorghum",
+                    "Groundnut",
+                    "Gram"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Maize",
+                "score": 100,
+                "expected_yield": "High",
+                "rotation": [
+                    "Soybean",
+                    "Cowpea",
+                    "Mustard"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Sugarcane",
+                "score": 100,
+                "expected_yield": "Very High",
+                "rotation": [
+                    "Legumes",
+                    "Onion",
+                    "Garlic"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Groundnut",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Cotton",
+                    "Millet",
+                    "Sorghum"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Soybean",
+                "score": 100,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Potato"
+                ],
+                "reason": "Optimal alignment."
+            },
+            {
+                "crop": "Wheat",
+                "score": 60,
+                "expected_yield": "High",
+                "rotation": [
+                    "Legumes",
+                    "Soybean",
+                    "Mustard"
+                ],
+                "reason": "Grows in Rabi"
+            },
+            {
+                "crop": "Potato",
+                "score": 60,
+                "expected_yield": "High",
+                "rotation": [
+                    "Maize",
+                    "Rice",
+                    "Cabbage"
+                ],
+                "reason": "Grows in Rabi"
+            },
+            {
+                "crop": "Millet",
+                "score": 57,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Pulses",
+                    "Groundnut"
+                ],
+                "reason": "Prefers Sandy, Red • Too much rain (max 600mm)"
+            },
+            {
+                "crop": "Mustard",
+                "score": 47,
+                "expected_yield": "Medium",
+                "rotation": [
+                    "Wheat",
+                    "Gram",
+                    "Maize"
+                ],
+                "reason": "Grows in Rabi • Too much rain (max 600mm)"
+            }
+        ],
+        "risk": {
+            "risk_level": "Low",
+            "risk_score": 0,
+            "warnings": [
+                "Optimal weather window."
+            ],
+            "irrigation": "Standard irrigation schedule tailored to specific crop requirements."
+        }
+    }
+]
